@@ -8,4 +8,10 @@ Adverse drug events (ADEs), which would cause significant harm to patients and i
 
 ## Attatchments
 
-[Appendix 1：Drug Knowledge Graph](data/Appendix 1：Drug Knowledge Graph)
+[Appendix 1：Drug Knowledge Graph](data/Appendix-1.xlsx)
+
+[Appendix 2：Corpus for binary classificationh](data/Appendix-2.xlsx)
+
+[Appendix 3：Corpus for NER](data/Appendix-3.xlsx)
+
+[Appendix 4：Corpus for alignemnt](data/Appendix-4.xlsx)
